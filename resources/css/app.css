@@ -1,0 +1,33 @@
+@import 'tailwindcss';
+
+@source '../js';
+@source '../views';
+
+@source not '../../src';
+@source not '../../storage';
+@source not '../../target';
+
+@theme {
+    --font-sans:
+        'Figtree', ui-sans-serif, system-ui, sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji', 'Segoe UI Symbol',
+        'Noto Color Emoji';
+
+    --animate-rise: rise 0.7s cubic-bezier(0.22, 1, 0.36, 1) both;
+
+    @keyframes rise {
+        from {
+            opacity: 0;
+            transform: translateY(12px);
+        }
+        to {
+            opacity: 1;
+            transform: translateY(0);
+        }
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .animate-rise {
+        animation: none;
+    }
+}

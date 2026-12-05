@@ -1,0 +1,15 @@
+# Mizan Syed
+
+> Mizan Syed is a software developer who builds with code and tinkers with AI. This is his personal link-up page.
+
+## Profiles
+
+- [GitHub](https://github.com/mizansyed): code and open-source projects
+- [LinkedIn](https://www.linkedin.com/in/mizansyed): professional profile
+- [Bluesky](https://bsky.app/profile/mizansyed.bsky.social): social posts
+- [dev-null](https://dev-null.sh/@mizansyed): social posts
+- [Twitter](https://twitter.com/mizansyed): social posts
+
+## Site
+
+- [Home](https://www.mizansyed.com/): the only page on this site
